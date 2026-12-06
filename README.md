@@ -7,20 +7,6 @@
   />
 
   <p><em>"Consistency beats talent."</em></p>
-
-  <!-- Uncomment and replace with your real links when ready:
-  <p>
-    <a href="https://linkedin.com/in/your-handle">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:your-email@example.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://your-portfolio.com">
-      <img src="https://img.shields.io/badge/Portfolio-BD93F9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-  </p>
-  -->
 </div>
 
 ---
