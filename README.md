@@ -9,8 +9,10 @@
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://streak-stats.demolab.com?user=Mihawk885&theme=dracula&hide_border=true&border_radius=10&timezone=Asia%2FKathmandu" height="165" alt="GitHub streak"/>
-    </td>
+  <img src="https://streak-stats.demolab.com?user=Mihawk885&theme=dracula&hide_border=true"
+       height="165"
+       alt="GitHub Streak Stats"/>
+</td>
     <td align="center">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mihawk885&layout=compact&theme=dracula&hide_border=true" height="165" alt="Top languages"/>
     </td>
