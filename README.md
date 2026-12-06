@@ -51,9 +51,9 @@
 
 <br>
 
-<img align="right" height="160" src="https://raw.githubusercontent.com/Animesh-Rathore/Animesh-Rathore/master/assets/goku.gif" alt="Anime animation"/>
-
-
+<div align="right">
+  <img height="160" src="https://raw.githubusercontent.com/Animesh-Rathore/Animesh-Rathore/master/assets/goku.gif" alt="Goku animation"/>
+</div>
 
 <br clear="right"/>
 
