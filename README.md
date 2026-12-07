@@ -1,6 +1,5 @@
 <div align="center">
   <h1>Hi, I'm Arayan Timalsena</h1>
-
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=520&lines=Building+Clean%2C+Practical+Software;Python+%7C+Java+%7C+TypeScript+%7C+SQL;Learning+%7C+Coding+%7C+Improving"
     alt="Developer introduction"
